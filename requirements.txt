@@ -1,0 +1,16 @@
+requests
+ipykernel
+python-dotenv
+openai
+pydantic
+docling
+lancedb
+streamlit
+tiktoken
+boto3
+google-cloud-storage
+tqdm
+pandas
+nltk
+transformers
+torch
